@@ -1,300 +1,122 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>ProVisuals — Visual Content Designer & Photographer</title>
-  <meta name="description" content="ProVisuals — Marketing visuals, photography, motion & short-form video for brands and startups. Freelance / contract." />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mustafa Mugul | Resume</title>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f6f5f6;--ink:#0c0c0c;--gold:#f5dc2f;--gold-text:#f5dc2f;--left:clamp(210px,25vw,320px);--gap:clamp(40px,5vw,80px);--h1:clamp(30px,3.6vw,48px)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:400 clamp(13.5px,.35vw + 11px,16px)/1.6 Raleway,Arial,sans-serif;font-variant-numeric:lining-nums}
+.page{max-width:1200px;margin:0 auto;padding:0 clamp(24px,5vw,64px) 72px}
+a{color:inherit;text-decoration:none;overflow-wrap:anywhere}a:hover,a:focus-visible{text-decoration:underline}
+ul{list-style:none}
 
-  <style>
-    :root{
-      --bg:#fff;
-      --text:#111;
-      --muted:#666;
-      --line:#e9e9e9;
-      --max:1100px;
-      --radius:14px;
-    }
-    *{ box-sizing:border-box; }
-    html,body{ margin:0; padding:0; background:var(--bg); color:var(--text); }
-    body{
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.55;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-    a{ color:inherit; text-decoration: underline; text-underline-offset: 3px; }
-    a:hover{ opacity:.75; }
-    .wrap{ max-width: var(--max); margin: 0 auto; padding: 28px 18px; }
-    header{ border-bottom:1px solid var(--line); }
-    .hero{
-      display:flex; align-items:flex-end; justify-content:space-between; gap:18px;
-      padding: 18px 0 14px;
-      flex-wrap: wrap;
-    }
-    h1{ margin:0; font-size:40px; line-height:1.1; letter-spacing:-0.02em; }
-    .lead{ margin:10px 0 8px; font-size:16px; color:var(--muted); max-width: 70ch; }
-    .meta{
-      margin:0; font-size:14px; color:var(--muted);
-      display:flex; flex-wrap:wrap; gap:10px; align-items:center;
-    }
-    .dot{ color:var(--line); }
-    .cta{ display:flex; gap:10px; flex-wrap:wrap; }
-    .btn{
-      display:inline-block; padding:10px 14px; border:1px solid var(--text);
-      text-decoration:none; font-size:14px; border-radius: 999px;
-    }
-    .btn.ghost{ border-color: var(--line); color: var(--muted); }
-    main section{ padding: 28px 0; border-bottom: 1px solid var(--line); }
-    h2{ margin:0 0 10px; font-size: 18px; letter-spacing: 0.02em; }
-    .sub{ margin:0 0 16px; font-size:14px; color:var(--muted); max-width: 78ch; }
-    .grid{
-      display:grid;
-      grid-template-columns: repeat(12, 1fr);
-      gap: 12px;
-    }
-    figure{ margin:0; }
-    .tile{
-      grid-column: span 6;
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      overflow:hidden;
-      background:#fafafa;
-    }
-    .tile img{
-      width:100%; height:auto; display:block;
-    }
-    .tile .cap{
-      padding:10px 12px;
-      font-size:13px;
-      color: var(--muted);
-      border-top:1px solid var(--line);
-      background:#fff;
-    }
-    .case{
-      padding: 16px 0 6px;
-      border-top: 1px solid var(--line);
-    }
-    .case:first-of-type{ border-top: 0; padding-top: 0; }
-    .case-head{
-      display:flex; align-items:baseline; justify-content:space-between; gap:14px; flex-wrap:wrap;
-      margin-bottom: 8px;
-    }
-    h3{ margin:0; font-size: 16px; }
-    .tags{ margin:0; font-size: 13px; color: var(--muted); }
-    .desc{
-      margin: 8px 0 14px;
-      font-size: 14px;
-      max-width: 85ch;
-    }
-    .list{ margin:0; padding-left:18px; }
-    .list li{ margin: 8px 0; }
-    .card{
-      border:1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 14px;
-      max-width: 78ch;
-      background: #fff;
-    }
-    .two{
-      display:grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      align-items: start;
-    }
-    .pillrow{ display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
-    .pill{
-      border:1px solid var(--line);
-      border-radius: 999px;
-      padding: 6px 10px;
-      font-size: 13px;
-      color: var(--muted);
-      background:#fff;
-    }
-    .video{
-      grid-column: span 12;
-      border:1px solid var(--line);
-      border-radius: var(--radius);
-      overflow:hidden;
-      background:#000;
-      aspect-ratio: 16 / 9;
-    }
-    .video iframe, .video video{
-      width:100%; height:100%; display:block; border:0;
-    }
-    footer{ padding: 22px 0 10px; color: var(--muted); font-size: 13px; }
-    .note{ font-size: 12px; color: var(--muted); margin-top: 10px; }
+.hero,.body{display:grid;grid-template-columns:var(--left) minmax(0,1fr);column-gap:var(--gap)}
+.id{position:relative;text-align:right;padding-top:100px}
+.id::before,.id::after{content:"";position:absolute;right:0;width:20px}
+.id::before{top:0;height:76px;background:var(--ink)}
+h1{font-size:var(--h1);font-weight:800;line-height:1.05;text-transform:uppercase}
+.contact{position:relative;padding:92px 34px 0 0;font-size:.9em}
+.contact::after{content:"";position:absolute;right:0;top:14px;bottom:0;width:20px;background:var(--gold)}
+h3{font-size:.9em;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.contact h3{margin-top:14px}
+.intro{padding-top:calc(100px + 2.1 * var(--h1));display:flex;flex-direction:column;justify-content:space-between;gap:36px}
+.role{font-size:var(--h1);font-weight:300;line-height:1.12;letter-spacing:.05em;text-transform:uppercase;color:var(--gold-text)}
 
-    @media (max-width: 860px){
-      h1{ font-size: 34px; }
-      .tile{ grid-column: span 12; }
-      .two{ grid-template-columns: 1fr; }
-    }
-  </style>
+.body{margin-top:44px}
+aside{text-align:right;padding-right:34px}
+main{border-left:1px solid var(--ink);margin-left:calc(-10.5px - var(--gap));padding-left:calc(var(--gap) + 9.5px)}
+h2{font-size:1.1em;font-weight:800;letter-spacing:.28em;text-transform:uppercase;margin-bottom:18px}
+aside section{margin-bottom:38px}
+.item{margin-bottom:18px}
+.job{margin-bottom:26px;break-inside:avoid}
+.date{font-size:.9em}
+.job h3{margin:2px 0 6px}
+.job h3 span{font-weight:600;border-left:1px solid;padding-left:8px;margin-left:6px}
+main>h2.more{margin-top:40px}
+main p,.intro p{max-width:72ch}
+
+@media (max-width:760px){
+ .page{margin:0;padding:0 22px 40px}
+ .hero{display:flex;flex-direction:column}.hero>div:first-child{display:contents}
+ .intro{order:1}.contact{order:2}
+ .id,.contact,aside{text-align:left;margin:0;padding-right:0}
+ .id{padding-top:64px}.id::before{left:0;height:40px}
+ .contact{padding:20px 0 0 36px;margin-top:24px}
+ .contact::after{left:0;top:20px}
+ .intro{padding-top:28px;gap:20px}.role{font-size:27px}
+ h1{font-size:34px}
+ .body{display:flex;flex-direction:column}
+ main{order:-1;border:0;margin:0 0 20px;padding:0}
+}
+@page{size:A4;margin:12mm}
+@media print{
+ body{background:none;font-size:11px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .page{margin:0;padding:0;box-shadow:none;max-width:none;background:none}
+ :root{--left:190px;--gap:44px;--h1:32px}
+}
+</style>
 </head>
-
 <body>
-  <header>
-    <div class="wrap">
-      <div class="hero">
-        <div>
-          <h1>ProVisuals</h1>
-          <p class="lead">Visual Content Designer & Photographer — marketing visuals, photography, motion & short-form video for brands and startups.</p>
-          <p class="meta">
-            <a href="mailto:you@email.com">you@email.com</a>
-            <span class="dot">•</span>
-            <a href="https://www.linkedin.com/in/yourhandle" target="_blank" rel="noreferrer">LinkedIn</a>
-            <span class="dot">•</span>
-            <a href="https://www.behance.net/proassets" target="_blank" rel="noreferrer">Behance (Design/Motion)</a>
-            <span class="dot">•</span>
-            <a href="https://youpic.com/yourprofile" target="_blank" rel="noreferrer">YouPic (Photo)</a>
-          </p>
-          <div class="pillrow">
-            <span class="pill">SF Bay Area • Remote</span>
-            <span class="pill">Freelance / Contract</span>
-            <span class="pill">Fast turnaround</span>
-          </div>
-        </div>
+<div class="page">
+<header class="hero">
+ <div>
+  <div class="id"><h1>Mustafa<br>Mugul</h1></div>
+  <address class="contact" style="font-style:normal;text-align:inherit">
+   <h3>Location</h3>San Francisco, United States
+   <h3>Contact</h3>
+   <a href="tel:+14154168596">+1 (415) 416-8596</a><br>
+   <a href="mailto:kaanmugul@gmail.com"><b>kaanmugul@gmail.com</b></a>
+   <h3>Portfolio</h3>
+   <a href="https://www.behance.net/provisualist">behance.net/provisualist</a><br>
+   <a href="https://youpic.com/fotografci">youpic.com/fotografci</a><br>
+   <a href="https://www.linkedin.com/in/provisualist">linkedin.com/in/provisualist</a>
+  </address>
+ </div>
+ <div class="intro">
+  <p class="role">Graphic Designer<br>Photographer<br>Visual Creator</p>
+  <p>Graphic designer, photographer and videographer with extensive experience in visual communication and creative production for print and digital platforms. I combine creative thinking with practical experience, clear communication, attention to detail and reliable delivery to support business and brand goals.</p>
+ </div>
+</header>
 
-        <div class="cta">
-          <a class="btn" href="#contact">Hire me</a>
-          <a class="btn ghost" href="#work">View work</a>
-        </div>
-      </div>
-    </div>
-  </header>
+<div class="body">
+<aside>
+ <section><h2>Education</h2>
+  <div class="item"><div class="date">2019 – 2023</div><h3>Anadolu University</h3>Bachelor’s, Design and Visual Communications</div>
+  <div class="item"><div class="date">2017 – 2020</div><h3>Anadolu University</h3>Bachelor’s, International Relations</div>
+ </section>
+ <section><h2>Skills</h2>
+  <ul><li>Graphic Design</li><li>Branding &amp; Visual Identity</li><li>Concept Development</li><li>Digital &amp; Print Design</li><li>Email Newsletter Design</li><li>Photography &amp; Retouching</li><li>Video Production &amp; Editing</li></ul>
+ </section>
+ <section><h2>Languages</h2>
+  <ul><li>Turkish: Native</li><li>English: Full professional</li><li>German: Limited working</li><li>Spanish: Elementary</li><li>Russian: Elementary</li></ul>
+ </section>
+ <section><h2>Courses</h2>
+  <ul><li>Building Laravel and Vue.js Web Apps</li><li>Adobe InDesign</li><li>Adobe Photoshop</li><li>Introduction to CSS3</li><li>Ideas from the History of Graphic Design</li></ul>
+ </section>
+</aside>
 
-  <main class="wrap">
-    <!-- PHOTOGRAPHY -->
-    <section id="photo">
-      <h2>Photography</h2>
-      <p class="sub">High-end commercial work: product, lifestyle, portraits. Replace the image files inside <strong>assets/</strong>.</p>
+<main>
+ <h2>Experience</h2>
+ <article class="job"><div class="date">Jan 2012 – Present, Istanbul</div><h3>Photographer &amp; Videographer <span>FotografTR</span></h3><p>Professional, event and commercial photography, video production, photo editing and visual content creation.</p></article>
+ <article class="job"><div class="date">Dec 2003 – Present, Istanbul</div><h3>Graphic &amp; Web Designer <span>Sordesign</span></h3><p>Graphic design, brand identity, website and e-commerce design, digital and print design.</p></article>
+ <article class="job"><div class="date">May 2022 – Jan 2023, Istanbul</div><h3>Senior Graphic Designer <span>FAGO Medical – Famex</span></h3><p>Cosmetic packaging, product catalogs, promotional materials, exhibition screens and marketing visuals.</p></article>
+ <article class="job"><div class="date">Jan 2021 – May 2022, Istanbul</div><h3>Graphic Designer <span>Deka Ayakkabı</span></h3><p>Product advertising, campaign visuals, e-commerce and social media graphics, print materials.</p></article>
+ <article class="job"><div class="date">Jan 2020 – Oct 2021, Germany</div><h3>Graphic Designer <span>Benjamin Michels</span></h3><p>Brand identity and guidelines, editorial design, book layout and social media graphics.</p></article>
+ <article class="job"><div class="date">Mar 2016 – May 2021, Istanbul</div><h3>Graphic Designer <span>Tüyap Fairs</span></h3><p>Exhibition graphics, posters, tickets, fair brochures and promotional print.</p></article>
+ <article class="job"><div class="date">Jan 2015 – May 2016, Istanbul</div><h3>Türkiye Supervisor <span>InStat Sports</span></h3><p>Sports and match filming, video production, post-production and sports content.</p></article>
+ <article class="job"><div class="date">Jan 2015 – Feb 2016, Istanbul</div><h3>Designer &amp; Digital Media Consultant <span>Ajans BY</span></h3><p>Advertising design, web banners, brochures and restaurant marketing visuals.</p></article>
 
-      <div class="grid">
-        <!-- Replace these with your best 6–9 images -->
-        <figure class="tile"><img src="img/Restaurant-Cafe-Plakatwand.jpg" alt="Photography 01"><figcaption class="cap">Product / brand</figcaption></figure>
-        <figure class="tile"><img src="assets/photo-02.jpg" alt="Photography 02"><figcaption class="cap">Lifestyle</figcaption></figure>
-        <figure class="tile"><img src="assets/photo-03.jpg" alt="Photography 03"><figcaption class="cap">Portrait</figcaption></figure>
-        <figure class="tile"><img src="assets/photo-04.jpg" alt="Photography 04"><figcaption class="cap">Product detail</figcaption></figure>
-        <figure class="tile"><img src="assets/photo-05.jpg" alt="Photography 05"><figcaption class="cap">Brand moment</figcaption></figure>
-        <figure class="tile"><img src="assets/photo-06.jpg" alt="Photography 06"><figcaption class="cap">Campaign shot</figcaption></figure>
-      </div>
-
-      <p class="note">Tip: Keep only your strongest work here. Less is more.</p>
-    </section>
-
-    <!-- SELECTED WORK / CASES -->
-    <section id="work">
-      <h2>Marketing Visuals & Motion</h2>
-      <p class="sub">Selected projects with a simple SF-style structure: goal → what I did → deliverables. Keep it short and visual.</p>
-
-      <article class="case">
-        <div class="case-head">
-          <h3>Project Title — Campaign creative assets</h3>
-          <p class="tags">Marketing Visuals • Social • Ads</p>
-        </div>
-        <p class="desc">
-          <strong>Goal:</strong> Produce a consistent set of campaign visuals for paid + organic channels.<br>
-          <strong>What I did:</strong> Styleframes, layouts, motion variations, export-ready files.<br>
-          <strong>Deliverables:</strong> Social creatives, ad formats, animated assets.
-        </p>
-
-        <div class="grid">
-          <figure class="tile"><img src="assets/design-01.jpg" alt="Design 01"><figcaption class="cap">Styleframe</figcaption></figure>
-          <figure class="tile"><img src="assets/design-02.jpg" alt="Design 02"><figcaption class="cap">Ad variation</figcaption></figure>
-          <figure class="tile"><img src="assets/design-03.jpg" alt="Design 03"><figcaption class="cap">Motion frame</figcaption></figure>
-          <figure class="tile"><img src="assets/design-04.jpg" alt="Design 04"><figcaption class="cap">Export set</figcaption></figure>
-        </div>
-      </article>
-
-      <article class="case">
-        <div class="case-head">
-          <h3>Project Title — Product / web visuals</h3>
-          <p class="tags">Visual Design • Web • Brand Assets</p>
-        </div>
-        <p class="desc">
-          <strong>Goal:</strong> Upgrade product visuals for a landing page and launch materials.<br>
-          <strong>What I did:</strong> Key visuals, icon set, layout assets, visual consistency rules.<br>
-          <strong>Deliverables:</strong> Web sections, banners, supporting visuals.
-        </p>
-
-        <div class="grid">
-          <figure class="tile"><img src="assets/design-05.jpg" alt="Design 05"><figcaption class="cap">Key visual</figcaption></figure>
-          <figure class="tile"><img src="assets/design-06.jpg" alt="Design 06"><figcaption class="cap">Web section</figcaption></figure>
-          <figure class="tile"><img src="assets/design-07.jpg" alt="Design 07"><figcaption class="cap">Icon / system</figcaption></figure>
-          <figure class="tile"><img src="assets/design-08.jpg" alt="Design 08"><figcaption class="cap">Marketing asset</figcaption></figure>
-        </div>
-      </article>
-    </section>
-
-    <!-- VIDEO -->
-    <section id="video">
-      <h2>Short-form Video</h2>
-      <p class="sub">Use Vimeo/YouTube embeds or self-hosted MP4. Replace the iframe src with your link.</p>
-
-      <div class="grid">
-        <div class="video">
-          <!-- Replace with your Vimeo/YouTube embed -->
-          <iframe
-            src="https://www.youtube.com/embed/dQw4w9WgXcQ"
-            title="Short-form video"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen>
-          </iframe>
-        </div>
-      </div>
-
-      <p class="note">Tip: Keep it 2–3 strong clips max. If needed, link out for more.</p>
-    </section>
-
-    <!-- SERVICES -->
-    <section id="services">
-      <h2>Services</h2>
-      <p class="sub">Clear, production-focused (SF-friendly). No fluff, no over-promising.</p>
-
-      <div class="two">
-        <div class="card">
-          <strong>Core</strong>
-          <ul class="list">
-            <li>Marketing visuals & creative assets (social, ads, web)</li>
-            <li>Commercial photography (product, lifestyle, portraits)</li>
-            <li>Motion & animation assets (social + product)</li>
-            <li>Short-form video edits (social-ready)</li>
-          </ul>
-        </div>
-
-        <div class="card">
-          <strong>Ways to work</strong>
-          <ul class="list">
-            <li>Project-based delivery (fixed scope)</li>
-            <li>Weekly support (retainer)</li>
-            <li>Monthly contract (part-time)</li>
-          </ul>
-          <p class="note">Optional: add your typical availability or response time.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact">
-      <h2>Contact</h2>
-      <p class="sub">Share scope, timeline, deliverables, and platform (web/social/ads). I’ll reply with availability and an estimate.</p>
-
-      <div class="card">
-        <p><strong>Email:</strong> <a href="mailto:you@email.com">you@email.com</a></p>
-        <p><strong>Location:</strong> SF Bay Area • Remote</p>
-        <p><strong>Status:</strong> Open for freelance / contract</p>
-        <p class="note">If you want: add a Calendly link here.</p>
-      </div>
-    </section>
-
-    <footer>
-      <p>© <span id="y"></span> ProVisuals</p>
-    </footer>
-  </main>
-
-  <script>
-    document.getElementById('y').textContent = new Date().getFullYear();
-  </script>
+ <h2 class="more">Earlier Experience</h2>
+ <article class="job"><div class="date">May 2013 – Dec 2014, Cyprus</div><h3>Videographer <span>Nasavision</span></h3><p>Camera operation, video editing and YouTube content.</p></article>
+ <article class="job"><div class="date">Jul 2011 – Apr 2013, Istanbul</div><h3>Graphic &amp; Web Designer <span>Aktürk Elektronik</span></h3><p>Corporate design, websites, e-commerce and online advertising.</p></article>
+ <article class="job"><div class="date">Mar 2010 – Jun 2011, Istanbul</div><h3>Designer &amp; Photographer <span>Armağan Oyuncak</span></h3><p>Product visuals, advertising, web and e-commerce.</p></article>
+ <article class="job"><div class="date">Jul 2006 – Jul 2010, Antalya</div><h3>Photographer <span>Maxx Royal Belek</span></h3><p>Summer-season guest photography at luxury hotels, including Voyage, Kempinski and TUI Magic Life.</p></article>
+ <article class="job"><div class="date">Jan 2006 – Feb 2009, Bolu</div><h3>Photographer <span>Kaya Palazzo Ski Resort</span></h3><p>Winter-season photo and video services for guests at Kartalkaya ski hotels.</p></article>
+</main>
+</div>
+</div>
 </body>
 </html>
