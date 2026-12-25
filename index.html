@@ -77,6 +77,26 @@ aside h2{letter-spacing:.16em}
  .contact{display:grid;grid-template-columns:auto auto;justify-content:start;gap:0 20px}
  .dom{display:none}
 }
+.item li{margin-bottom:4px}
+main>.certs h2.more{margin-top:40px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+@media screen and (max-width:760px){.cols{grid-template-columns:1fr}}
+.certs li{font-size:12px;line-height:1.45}
+@media print{.certs li{font-size:10px}}
+.certs h3{margin-bottom:4px}
+.certs li{display:flex;flex-direction:row-reverse;gap:7px;margin-bottom:3px}
+.certs li::before{content:"";flex:none;width:4px;height:4px;border-radius:50%;background:var(--ink);margin-top:.6em}
+@media screen and (max-width:760px){.certs li{flex-direction:row}}
+.body h2,.skills h2{font-size:1.25em;border-bottom:1px solid var(--ink);padding-bottom:6px;width:fit-content}
+aside h2,.skills h2{font-size:clamp(12.5px,1.35vw,18px);letter-spacing:.1em}
+aside h2,.skills h2{margin-left:auto}
+@media screen and (max-width:760px){aside h2,.skills h2{margin-left:0}}
+@media screen and (max-width:760px){.skills h2{display:none}aside h2{font-size:1.25em}}
+.row{flex-direction:row-reverse;justify-content:flex-end}
+.row{flex-direction:row;justify-content:flex-start}
+main h2{display:flex;flex-direction:row-reverse;gap:8px}main h2 i{margin:0}
+@media screen and (max-width:760px){aside h2{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:8px}aside h2 i{margin:0}}
+main h2,aside h2,.row{align-items:center}
 </style>
 </head>
 <body>
@@ -87,7 +107,7 @@ aside h2{letter-spacing:.16em}
  <p class="role">Graphic Designer<br>&amp; Photographer</p>
  <p class="about">Graphic designer, photographer and videographer with extensive experience in visual communication and creative production for print and digital platforms. I combine creative thinking with practical experience, clear communication, attention to detail and reliable delivery to support business and brand goals.</p>
  </div>
- <section class="skills"><h2>Skills <i class="fa-solid fa-pen-ruler" aria-hidden="true"></i></h2>
+ <section class="skills">
   <ul><li>Graphic Design</li><li>Branding &amp; Visual Identity</li><li>Social Media Design</li><li>Print Design</li><li>Packaging Design</li><li>Photography</li><li>Videography</li></ul>
  </section>
  <div class="info">
@@ -109,8 +129,13 @@ aside h2{letter-spacing:.16em}
   <div class="item"><div class="date">2019 – 2023</div><h3>Anadolu University</h3>Bachelor’s, Design and Visual Communications</div>
   <div class="item"><div class="date">2017 – 2020</div><h3>Anadolu University</h3>Bachelor’s, International Relations</div>
  </section>
- <section><h2>Courses <i class="fa-solid fa-certificate" aria-hidden="true"></i></h2>
-  <ul><li>Building Laravel and Vue.js Web Apps</li><li>Adobe InDesign</li><li>Adobe Photoshop</li><li>Introduction to CSS3</li><li>Ideas from the History of Graphic Design</li></ul>
+ <section class="certs"><h2>Certifications <i class="fa-solid fa-certificate" aria-hidden="true"></i></h2>
+  <div class="item"><h3>Graphic Design</h3><ul><li>Graphic Design Specialization</li><li>Fundamentals of Graphic Design</li><li>Introduction to Typography</li><li>Introduction to Imagemaking</li><li>Ideas from the History of Graphic Design</li><li>Brand New Brand</li></ul></div>
+  <div class="item"><h3>UI / UX Design</h3><ul><li>UI / UX Design Specialization</li><li>Visual Elements of User Interface Design</li><li>UX Design Fundamentals</li><li>Web Design: Wireframes to Prototypes</li></ul></div>
+  <div class="item"><h3>Adobe Software</h3><ul><li>Photoshop</li><li>Illustrator</li><li>InDesign</li></ul></div>
+  <div class="item"><h3>Photography</h3><ul><li>Professional Photography</li><li>SLR Pro Photography</li></ul></div>
+  <div class="item"><h3>Videography</h3><ul><li>Video Foundations: Cameras and Shooting</li><li>Final Cut Pro X Essential Training</li><li>DaVinci Resolve: Color Correction</li><li>Learning EDIUS 6</li><li>Nuke Essential Training</li></ul></div>
+  <div class="item"><h3>Web Development</h3><ul><li>Introduction to HTML5</li><li>Introduction to CSS3</li><li>JavaScript Essential Training</li></ul></div>
  </section>
  <section><h2>Languages <i class="fa-solid fa-language" aria-hidden="true"></i></h2>
   <ul><li>Turkish: Native</li><li>English: Full professional</li><li>German: Limited working</li><li>Spanish: Elementary</li><li>Russian: Elementary</li></ul>
