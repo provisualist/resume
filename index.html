@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mustafa Mugul | Resume</title>
-<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <style>
 :root{--paper:#f6f5f6;--ink:#0c0c0c;--gold:#f5dc2f;--gold-text:#f5dc2f;--left:clamp(210px,25vw,320px);--gap:clamp(40px,5vw,80px);--h1:clamp(30px,3.6vw,48px)}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -14,16 +15,9 @@ a{color:inherit;text-decoration:none;overflow-wrap:anywhere}a:hover,a:focus-visi
 ul{list-style:none}
 
 .hero,.body{display:grid;grid-template-columns:var(--left) minmax(0,1fr);column-gap:var(--gap)}
-.id{position:relative;text-align:right;padding-top:100px}
-.id::before,.id::after{content:"";position:absolute;right:0;width:20px}
-.id::before{top:0;height:76px;background:var(--ink)}
-h1{font-size:var(--h1);font-weight:800;line-height:1.05;text-transform:uppercase}
-.contact{position:relative;padding:92px 34px 0 0;font-size:.9em}
-.contact::after{content:"";position:absolute;right:0;top:14px;bottom:0;width:20px;background:var(--gold)}
+h1{font-size:var(--h1);font-weight:900;line-height:1.05;text-transform:uppercase}
 h3{font-size:.9em;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
-.contact h3{margin-top:14px}
-.intro{padding-top:calc(100px + 2.1 * var(--h1));display:flex;flex-direction:column;justify-content:space-between;gap:36px}
-.role{font-size:var(--h1);font-weight:300;line-height:1.12;letter-spacing:.05em;text-transform:uppercase;color:var(--gold-text)}
+.role{font-size:var(--h1);font-weight:600;line-height:1.12;letter-spacing:.05em;text-transform:uppercase;color:var(--gold-text)}
 
 .body{margin-top:44px}
 aside{text-align:right;padding-right:34px}
@@ -38,16 +32,13 @@ aside section{margin-bottom:38px}
 main>h2.more{margin-top:40px}
 main p,.intro p{max-width:72ch}
 
-@media (max-width:760px){
+.row{display:flex;gap:8px;align-items:baseline}
+.row i{width:16px;flex:none;text-align:center}
+h2 i{letter-spacing:0;margin-left:4px}
+aside h2{letter-spacing:.16em}
+@media screen and (max-width:760px){
  .page{margin:0;padding:0 22px 40px}
- .hero{display:flex;flex-direction:column}.hero>div:first-child{display:contents}
- .intro{order:1}.contact{order:2}
- .id,.contact,aside{text-align:left;margin:0;padding-right:0}
- .id{padding-top:64px}.id::before{left:0;height:40px}
- .contact{padding:20px 0 0 36px;margin-top:24px}
- .contact::after{left:0;top:20px}
- .intro{padding-top:28px;gap:20px}.role{font-size:27px}
- h1{font-size:34px}
+ aside{text-align:left;margin:0;padding-right:0}
  .body{display:flex;flex-direction:column}
  main{order:-1;border:0;margin:0 0 20px;padding:0}
 }
@@ -57,49 +48,77 @@ main p,.intro p{max-width:72ch}
  .page{margin:0;padding:0;box-shadow:none;max-width:none;background:none}
  :root{--left:190px;--gap:44px;--h1:32px}
 }
+.id,.role{position:relative}
+.id::before,.role::before,.info::before{content:"";position:absolute;width:20px}
+.id{grid-column:1;grid-row:1;text-align:right;padding:72px 32px 0 0}
+.id::before{right:0;top:0;bottom:0;background:var(--ink)}
+.hero h1{font-size:calc(var(--h1) * .66);line-height:1.05}
+.info{grid-column:2;grid-row:1;padding-top:72px}
+.contact{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:12px 64px;font-style:normal;font-size:.9em}
+.headline{grid-column:2;grid-row:2;margin-top:24px}
+.about{margin-top:20px;max-width:72ch}
+.skills{grid-column:1;grid-row:2;position:relative;margin-top:24px;padding:calc(var(--h1) * .2) 34px 0 0;text-align:right}
+.skills::after{content:"";position:absolute;right:0;top:calc(var(--h1) * .2);bottom:0;width:20px;background:var(--gold)}
+@media screen and (max-width:760px){
+ .hero{display:flex;flex-direction:column}
+ .id{text-align:left;padding:64px 0 0}.id::before{left:0;right:auto;bottom:auto;height:40px}
+ .hero h1{font-size:34px}
+ .role{margin-top:28px;font-size:27px}
+ .headline{order:0}.skills{order:2;text-align:left;margin-top:28px;padding:0}.skills::after{display:none}
+ .info{position:relative;padding:20px 0 0}
+ .contact{flex-direction:column;gap:0;position:relative}
+ .hero h1{font-size:clamp(18px,5.4vw,24px);letter-spacing:.04em;white-space:nowrap}
+ .hero h1 br{display:none}
+ .id{padding-top:56px}
+ .headline{margin-top:6px}
+ .role{margin-top:0;font-size:clamp(23px,7vw,34px);letter-spacing:.03em}
+ .skills{padding-left:36px}
+ .skills::after{display:block;left:0;right:auto;top:0}
+ .contact{display:grid;grid-template-columns:auto auto;justify-content:start;gap:0 20px}
+ .dom{display:none}
+}
 </style>
 </head>
 <body>
 <div class="page">
 <header class="hero">
- <div>
-  <div class="id"><h1>Mustafa<br>Mugul</h1></div>
-  <address class="contact" style="font-style:normal;text-align:inherit">
-   <h3>Location</h3>San Francisco, United States
-   <h3>Contact</h3>
-   <a href="tel:+14154168596">+1 (415) 416-8596</a><br>
-   <a href="mailto:kaanmugul@gmail.com"><b>kaanmugul@gmail.com</b></a>
-   <h3>Portfolio</h3>
-   <a href="https://www.behance.net/provisualist">behance.net/provisualist</a><br>
-   <a href="https://youpic.com/fotografci">youpic.com/fotografci</a><br>
-   <a href="https://www.linkedin.com/in/provisualist">linkedin.com/in/provisualist</a>
-  </address>
+ <div class="id"><h1>Mustafa <br>Mugul</h1></div>
+ <div class="headline">
+ <p class="role">Graphic Designer<br>&amp; Photographer</p>
+ <p class="about">Graphic designer, photographer and videographer with extensive experience in visual communication and creative production for print and digital platforms. I combine creative thinking with practical experience, clear communication, attention to detail and reliable delivery to support business and brand goals.</p>
  </div>
- <div class="intro">
-  <p class="role">Graphic Designer<br>Photographer<br>Visual Creator</p>
-  <p>Graphic designer, photographer and videographer with extensive experience in visual communication and creative production for print and digital platforms. I combine creative thinking with practical experience, clear communication, attention to detail and reliable delivery to support business and brand goals.</p>
+ <section class="skills"><h2>Skills <i class="fa-solid fa-pen-ruler" aria-hidden="true"></i></h2>
+  <ul><li>Graphic Design</li><li>Branding &amp; Visual Identity</li><li>Social Media Design</li><li>Print Design</li><li>Packaging Design</li><li>Photography</li><li>Videography</li></ul>
+ </section>
+ <div class="info">
+  <address class="contact">
+   <div><div class="row"><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+14154168596">+1 (415) 416-8596</a></div>
+<div class="row"><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:kmmugul@gmail.com"><b>kmmugul@gmail.com</b></a></div>
+<div class="row"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>San Francisco, United States</span></div>
+</div>
+   <div><div class="row"><i class="fa-brands fa-behance" aria-hidden="true"></i><a href="https://www.behance.net/provisualist"><span class="dom">behance.net/</span>provisualist</a></div>
+<div class="row"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i><a href="https://www.linkedin.com/in/provisualist"><span class="dom">linkedin.com/in/</span>provisualist</a></div>
+</div>
+  </address>
  </div>
 </header>
 
 <div class="body">
 <aside>
- <section><h2>Education</h2>
+ <section><h2>Education <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></h2>
   <div class="item"><div class="date">2019 – 2023</div><h3>Anadolu University</h3>Bachelor’s, Design and Visual Communications</div>
   <div class="item"><div class="date">2017 – 2020</div><h3>Anadolu University</h3>Bachelor’s, International Relations</div>
  </section>
- <section><h2>Skills</h2>
-  <ul><li>Graphic Design</li><li>Branding &amp; Visual Identity</li><li>Concept Development</li><li>Digital &amp; Print Design</li><li>Email Newsletter Design</li><li>Photography &amp; Retouching</li><li>Video Production &amp; Editing</li></ul>
- </section>
- <section><h2>Languages</h2>
-  <ul><li>Turkish: Native</li><li>English: Full professional</li><li>German: Limited working</li><li>Spanish: Elementary</li><li>Russian: Elementary</li></ul>
- </section>
- <section><h2>Courses</h2>
+ <section><h2>Courses <i class="fa-solid fa-certificate" aria-hidden="true"></i></h2>
   <ul><li>Building Laravel and Vue.js Web Apps</li><li>Adobe InDesign</li><li>Adobe Photoshop</li><li>Introduction to CSS3</li><li>Ideas from the History of Graphic Design</li></ul>
+ </section>
+ <section><h2>Languages <i class="fa-solid fa-language" aria-hidden="true"></i></h2>
+  <ul><li>Turkish: Native</li><li>English: Full professional</li><li>German: Limited working</li><li>Spanish: Elementary</li><li>Russian: Elementary</li></ul>
  </section>
 </aside>
 
 <main>
- <h2>Experience</h2>
+ <h2>Experience <i class="fa-solid fa-briefcase" aria-hidden="true"></i></h2>
  <article class="job"><div class="date">Jan 2012 – Present, Istanbul</div><h3>Photographer &amp; Videographer <span>FotografTR</span></h3><p>Professional, event and commercial photography, video production, photo editing and visual content creation.</p></article>
  <article class="job"><div class="date">Dec 2003 – Present, Istanbul</div><h3>Graphic &amp; Web Designer <span>Sordesign</span></h3><p>Graphic design, brand identity, website and e-commerce design, digital and print design.</p></article>
  <article class="job"><div class="date">May 2022 – Jan 2023, Istanbul</div><h3>Senior Graphic Designer <span>FAGO Medical – Famex</span></h3><p>Cosmetic packaging, product catalogs, promotional materials, exhibition screens and marketing visuals.</p></article>
@@ -109,7 +128,7 @@ main p,.intro p{max-width:72ch}
  <article class="job"><div class="date">Jan 2015 – May 2016, Istanbul</div><h3>Türkiye Supervisor <span>InStat Sports</span></h3><p>Sports and match filming, video production, post-production and sports content.</p></article>
  <article class="job"><div class="date">Jan 2015 – Feb 2016, Istanbul</div><h3>Designer &amp; Digital Media Consultant <span>Ajans BY</span></h3><p>Advertising design, web banners, brochures and restaurant marketing visuals.</p></article>
 
- <h2 class="more">Earlier Experience</h2>
+ <h2 class="more">Earlier Experience <i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i></h2>
  <article class="job"><div class="date">May 2013 – Dec 2014, Cyprus</div><h3>Videographer <span>Nasavision</span></h3><p>Camera operation, video editing and YouTube content.</p></article>
  <article class="job"><div class="date">Jul 2011 – Apr 2013, Istanbul</div><h3>Graphic &amp; Web Designer <span>Aktürk Elektronik</span></h3><p>Corporate design, websites, e-commerce and online advertising.</p></article>
  <article class="job"><div class="date">Mar 2010 – Jun 2011, Istanbul</div><h3>Designer &amp; Photographer <span>Armağan Oyuncak</span></h3><p>Product visuals, advertising, web and e-commerce.</p></article>
